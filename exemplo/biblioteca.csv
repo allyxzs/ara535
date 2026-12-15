@@ -1,0 +1,13 @@
+titulo;autor;genero;paginas;pagina_atual;status;nota;prioridade;resenha
+Dom Casmurro;Machado de Assis;Romance;256;256;lido;5;3;sim
+Memórias Póstumas de Brás Cubas;Machado de Assis;Romance;368;368;lido;5;3;sim
+A Hora da Estrela;Clarice Lispector;Romance;88;88;lido;4;3;sim
+Vidas Secas;Graciliano Ramos;Romance;176;176;lido;4;3;nao
+Capitães da Areia;Jorge Amado;Romance;280;280;lido;5;3;sim
+O Cortiço;Aluísio Azevedo;Romance;304;304;lido;3;3;nao
+O Alienista;Machado de Assis;Novela;112;112;lido;4;3;sim
+Grande Sertão: Veredas;João Guimarães Rosa;Romance;608;214;lendo;0;1;nao
+Cem Anos de Solidão;Gabriel García Márquez;Romance;448;0;fila;0;1;nao
+Ensaio sobre a Cegueira;José Saramago;Romance;312;0;fila;0;2;nao
+Sagarana;João Guimarães Rosa;Contos;386;0;fila;0;2;nao
+A Rosa do Povo;Carlos Drummond de Andrade;Poesia;272;0;fila;0;3;nao
